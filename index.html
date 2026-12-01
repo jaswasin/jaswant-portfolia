@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Portfolio</title>
+    <title>Jaswant Singh | Research & Architecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,10 +17,10 @@
             <div class="nav-brand">Jaswant Singh</div>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#work">Work</a></li>
+                <li><a href="#about">Biography</a></li>
+                <li><a href="#work">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#blog">Blog</a></li>
+                <li><a href="#blog">Publications</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -30,6 +33,7 @@
                 <h1>Jaswant Singh</h1>
                 <h2>Principal Engineer & Solutions Architect</h2>
                 <p>Strategic AI-Native Senior Solutions Architect with 18+ years of experience delivering scalable, enterprise-grade applications. Proven Business-Technology leader driving digital transformation through cloud-native architectures, with deep expertise in microservices, Agentic AI, and legacy modernization.</p>
+                <p class="interests"><strong>Research interests:</strong> Agentic AI systems, LLM routing and inference cost optimization, world models, distributed and cloud-native architectures.</p>
                 <div class="hero-links">
                     <a href="mailto:jaswant.singh@nagarro.com" class="btn btn-primary"><i class="fas fa-envelope"></i> Email</a>
                     <a href="https://www.linkedin.com/in/jaswant-singh-3045ba17/" class="btn btn-secondary" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
@@ -46,26 +50,59 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2>About Me</h2>
+            <h2>Biography</h2>
             <p>I am a Principal Engineer and Solutions Architect based in Bengaluru with 18+ years of experience in designing and delivering enterprise-grade, scalable applications. My career spans across product-based and service-based organizations, where I've led digital transformation initiatives through cloud-native architectures and cutting-edge technologies.</p>
             <p>I specialize in designing multi-cloud marketplace solutions, orchestrating microservices-based ecosystems, and architecting AI-driven systems using Langchain and Agentic frameworks. Currently, I lead architectural initiatives at Nagarro, focusing on building resilient, high-impact solutions that align technology with business objectives. I'm passionate about staying at the forefront of emerging technologies and translating complex business requirements into elegant, scalable technical solutions.</p>
             <div class="skills">
                 <h3>Key Skills & Expertise</h3>
                 <div class="skills-grid">
-                    <span class="skill-tag">Cloud Architecture</span>
-                    <span class="skill-tag">Microservices</span>
-                    <span class="skill-tag">Agentic AI</span>
-                    <span class="skill-tag">LangChain</span>
-                    <span class="skill-tag">C# .NET</span>
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">React.js</span>
-                    <span class="skill-tag">AWS</span>
-                    <span class="skill-tag">Azure</span>
-                    <span class="skill-tag">Docker</span>
-                    <span class="skill-tag">Kubernetes</span>
-                    <span class="skill-tag">GraphQL</span>
-                    <span class="skill-tag">SQL Server</span>
-                    <span class="skill-tag">Prompt Engineering</span>
+                    <div class="skill-group">
+                        <h4><i class="fas fa-brain"></i> AI &amp; Machine Learning</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Agentic AI</span>
+                            <span class="skill-tag">LangChain</span>
+                            <span class="skill-tag">Prompt Engineering</span>
+                            <span class="skill-tag">OpenAI Agent SDK</span>
+                            <span class="skill-tag">Semantic Search</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4><i class="fas fa-sitemap"></i> Architecture</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Cloud Architecture</span>
+                            <span class="skill-tag">Microservices</span>
+                            <span class="skill-tag">API Design</span>
+                            <span class="skill-tag">Legacy Modernization</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4><i class="fas fa-cloud"></i> Cloud &amp; DevOps</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">Azure</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Kubernetes</span>
+                            <span class="skill-tag">Terraform</span>
+                            <span class="skill-tag">CI/CD</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4><i class="fas fa-code"></i> Languages &amp; Frameworks</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">C# .NET</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">GraphQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4><i class="fas fa-database"></i> Data</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SQL Server</span>
+                            <span class="skill-tag">ChromaDB</span>
+                            <span class="skill-tag">Apache Kafka</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -74,7 +111,7 @@
     <!-- Work Experience Section -->
     <section id="work" class="work-experience">
         <div class="container">
-            <h2>Work Experience</h2>
+            <h2>Professional Experience</h2>
             <div class="experience-item">
                 <h3>Principal Engineer</h3>
                 <p class="company">Nagarro • Bengaluru, India</p>
@@ -105,7 +142,7 @@
     <!-- Featured Projects Section -->
     <section id="projects" class="featured-projects">
         <div class="container">
-            <h2>Featured Projects</h2>
+            <h2>Selected Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-header">
@@ -158,7 +195,7 @@
     <!-- Blog / Latest Thinking Section -->
     <section id="blog" class="blog">
         <div class="container">
-            <h2>Latest Thinking</h2>
+            <h2>Publications &amp; Writing</h2>
             <div class="blog-grid">
                 <article class="blog-card">
                     <div class="blog-date">October 12, 2026</div>
@@ -188,7 +225,7 @@
     <!-- Contact / CTA Section -->
     <section id="contact" class="contact-section">
         <div class="container">
-            <h2>Let's Connect</h2>
+            <h2>Contact</h2>
             <p>Always open to discussing new research collaborations, architectural challenges, and innovative AI-driven solutions. Let's build something impactful together.</p>
             <div class="contact-links">
                 <a href="mailto:jaswant.singh@nagarro.com" class="btn btn-primary"><i class="fas fa-envelope"></i> Email</a>

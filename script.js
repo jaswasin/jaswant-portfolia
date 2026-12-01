@@ -88,8 +88,8 @@ async function fetchMediumPosts() {
             // Clear existing blog cards
             blogGrid.innerHTML = '';
 
-            // Get first 3 posts
-            const posts = data.items.slice(0, 3);
+            // Show all posts returned by the feed
+            const posts = data.items;
 
             // Create blog cards for each post
             posts.forEach(item => {
@@ -140,11 +140,11 @@ scrollToTopBtn.style.cssText = `
     position: fixed;
     bottom: 20px;
     right: 20px;
-    background-color: #0066cc;
+    background-color: #1f3a68;
     color: white;
     border: none;
-    padding: 12px 15px;
-    border-radius: 50%;
+    padding: 8px 13px;
+    border-radius: 3px;
     cursor: pointer;
     font-size: 20px;
     display: none;
@@ -170,13 +170,11 @@ scrollToTopBtn.addEventListener('click', () => {
 });
 
 scrollToTopBtn.addEventListener('mouseover', () => {
-    scrollToTopBtn.style.backgroundColor = '#0052a3';
-    scrollToTopBtn.style.transform = 'scale(1.1)';
+    scrollToTopBtn.style.backgroundColor = '#8c1d2f';
 });
 
 scrollToTopBtn.addEventListener('mouseout', () => {
-    scrollToTopBtn.style.backgroundColor = '#0066cc';
-    scrollToTopBtn.style.transform = 'scale(1)';
+    scrollToTopBtn.style.backgroundColor = '#1f3a68';
 });
 
 // =============================================
@@ -197,9 +195,8 @@ style.textContent = `
     }
 
     .nav-links a.active {
-        color: #0066cc;
-        font-weight: 700;
-        border-bottom: 2px solid #0066cc;
+        color: #8c1d2f;
+        border-bottom: 1px solid #8c1d2f;
     }
 `;
 document.head.appendChild(style);
@@ -217,8 +214,8 @@ function generateDynamicFavicon() {
 
     // Create gradient background
     const gradient = ctx.createLinearGradient(0, 0, 64, 64);
-    gradient.addColorStop(0, '#0066cc');
-    gradient.addColorStop(1, '#0052a3');
+    gradient.addColorStop(0, '#1f3a68');
+    gradient.addColorStop(1, '#162a4d');
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, 64, 64);
 
