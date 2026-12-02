@@ -164,7 +164,11 @@ section h2 {
    ============================================= */
 
 .hero {
-    padding: 56px 0 40px;
+    padding: 40px 0 8px;
+}
+
+.about {
+    padding-top: 24px;
 }
 
 .hero-content {
@@ -288,6 +292,52 @@ section h2 {
     border: 1px solid var(--rule);
     border-radius: 3px;
     padding: 0.15rem 0.55rem;
+}
+
+/* =============================================
+   RESEARCH
+   ============================================= */
+
+.research-intro {
+    margin-bottom: 1.5rem;
+    color: var(--text-muted);
+}
+
+.research-item {
+    padding-left: 1rem;
+    border-left: 3px solid var(--accent);
+    margin-bottom: 1.75rem;
+}
+
+.research-item:last-child {
+    margin-bottom: 0;
+}
+
+.research-venue {
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent-hover);
+    margin-bottom: 0.2rem;
+}
+
+.research-item h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.research-item p {
+    font-size: 0.98rem;
+    text-align: justify;
+    hyphens: auto;
+}
+
+@media (max-width: 720px) {
+    .research-item p {
+        text-align: left;
+    }
 }
 
 /* =============================================
